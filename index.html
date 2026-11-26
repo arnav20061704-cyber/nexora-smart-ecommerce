@@ -1,0 +1,473 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090a12">
+
+    <title>NEXORA — Smart Shopping</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement">
+        ✳ THE NEXORA DROP IS LIVE
+        <span>— Free shipping on orders over ₹2,499</span>
+    </div>
+
+    <!-- Navbar -->
+    <header>
+
+        <a class="brand" href="#">
+            <i>N</i> NEXORA<span>.</span>
+        </a>
+
+        <nav id="navigation">
+            <a href="#shop">Shop</a>
+            <a href="#collections">Collections</a>
+            <a href="#story">Our Story</a>
+        </nav>
+
+        <div class="actions">
+
+            <button id="wishHead">
+                ♡ <sup id="wishCount">0</sup>
+            </button>
+
+            <button class="bag" id="openCart">
+                Bag <b id="cartCount">0</b> ↗
+            </button>
+
+            <button id="menu">☰</button>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero" id="story">
+
+            <div class="gridfx"></div>
+
+            <div class="hero-copy">
+
+                <small class="eyebrow">
+                    — CURATED FOR WHAT'S NEXT
+                </small>
+
+                <h1>
+                    Find your<br>
+                    <em>next</em> favourite.
+                </h1>
+
+                <p>
+                    Objects with purpose. Design with a point of view.
+                    Discover the pieces shaping tomorrow.
+                </p>
+
+                <div class="hero-links">
+
+                    <a class="lime-btn" href="#shop">
+                        Explore collection ↗
+                    </a>
+
+                    <a href="#collections">
+                        Discover the edit →
+                    </a>
+
+                </div>
+
+                <div class="proof">
+
+                    <b>★★★★★</b>
+
+                    <span>
+                        <strong>4.9/5</strong><br>
+                        Loved by 12k+ shoppers
+                    </span>
+
+                    <span class="proofsep"></span>
+
+                    <span>
+                        <strong>24h</strong><br>
+                        Weekday dispatch
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="hero-art">
+
+                <div class="orb"></div>
+                <div class="ring"></div>
+
+                <img
+                    src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=90"
+                    alt="Premium headphones"
+                >
+
+                <div class="float-label">
+                    ✳ EDITOR'S PICK
+                    <b>01 / 04</b>
+                </div>
+
+                <div class="float-card">
+
+                    <small>THE SOUND OBJECT</small>
+
+                    <h3>
+                        Studio One<br>
+                        Wireless
+                    </h3>
+
+                    <b>₹8,499 <span>↗</span></b>
+
+                </div>
+
+            </div>
+
+            <div class="scroll">
+                SCROLL TO EXPLORE
+                <span></span>
+                01 — 04
+            </div>
+
+        </section>
+
+        <!-- Moving ticker -->
+        <div class="ticker">
+            ✳ THOUGHTFUL DESIGN
+            ✦ MADE FOR EVERYDAY
+            ✳ LESS ORDINARY, MORE YOU
+            ✦ THOUGHTFUL DESIGN
+        </div>
+
+        <!-- Categories -->
+        <section class="wrap" id="collections">
+
+            <div class="heading">
+
+                <div>
+                    <small class="eyebrow">THE NEXORA EDIT</small>
+                    <h2>Shop by <em>mood.</em></h2>
+                </div>
+
+                <p>
+                    Good things, grouped by the way<br>
+                    you live, work and move.
+                </p>
+
+            </div>
+
+            <div class="categories">
+
+                <button data-cat="Tech">
+
+                    <small>01 / TECH</small>
+
+                    <b>
+                        The future,<br>
+                        now.
+                    </b>
+
+                    <span>Explore tech ↗</span>
+
+                    <img
+                        src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=700&q=85"
+                        alt="Technology"
+                    >
+
+                </button>
+
+                <button data-cat="Style">
+
+                    <small>02 / STYLE</small>
+
+                    <b>
+                        Wear your<br>
+                        point of view.
+                    </b>
+
+                    <span>Explore style ↗</span>
+
+                    <img
+                        src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=85"
+                        alt="Style"
+                    >
+
+                </button>
+
+                <button data-cat="Living">
+
+                    <small>03 / LIVING</small>
+
+                    <b>
+                        Make room<br>
+                        for better.
+                    </b>
+
+                    <span>Explore living ↗</span>
+
+                    <img
+                        src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=700&q=85"
+                        alt="Home decor"
+                    >
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Products -->
+        <section class="wrap shop" id="shop">
+
+            <div class="heading">
+
+                <div>
+                    <small class="eyebrow">
+                        HANDPICKED, NEVER RANDOM
+                    </small>
+
+                    <h2>
+                        The latest <em>and greatest.</em>
+                    </h2>
+                </div>
+
+                <p id="countText">
+                    8 PRODUCTS · CURATED DROP 06
+                </p>
+
+            </div>
+
+            <div class="toolbar">
+
+                <div id="tabs">
+
+                    <button class="active" data-filter="All">
+                        All pieces
+                    </button>
+
+                    <button data-filter="Tech">Tech</button>
+
+                    <button data-filter="Style">Style</button>
+
+                    <button data-filter="Living">Living</button>
+
+                </div>
+
+                <div class="tools">
+
+                    <input
+                        id="search"
+                        placeholder="⌕ Search the collection..."
+                        type="search"
+                    >
+
+                    <select id="sort">
+
+                        <option value="featured">
+                            Sort: Featured
+                        </option>
+
+                        <option value="low">
+                            Price: Low to high
+                        </option>
+
+                        <option value="high">
+                            Price: High to low
+                        </option>
+
+                        <option value="rating">
+                            Top rated
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="products" id="products"></div>
+
+            <div id="empty" hidden>
+
+                <h3>No matches found</h3>
+
+                <p>Try another search or category.</p>
+
+                <button id="reset">
+                    Reset filters
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Feature section -->
+        <section class="feature wrap">
+
+            <div>
+
+                <small class="eyebrow">
+                    A LITTLE MORE YOU
+                </small>
+
+                <h2>
+                    Not just things.<br>
+                    <em>Good decisions.</em>
+                </h2>
+
+                <p>
+                    We look for the details that make a product worth
+                    keeping — thoughtful materials, considered design
+                    and everyday usefulness.
+                </p>
+
+                <a href="#shop">
+                    Meet the collection →
+                </a>
+
+            </div>
+
+            <img
+                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=90"
+                alt="Statement sneaker"
+            >
+
+        </section>
+
+        <!-- Benefits -->
+        <section class="values wrap">
+
+            <div>
+                ✳
+                <b>Considered quality</b>
+                <small>Pieces picked to go the distance.</small>
+            </div>
+
+            <div>
+                ↗
+                <b>Easy by design</b>
+                <small>A smoother way to find your thing.</small>
+            </div>
+
+            <div>
+                ◇
+                <b>Made for real life</b>
+                <small>Useful, beautiful, never overdone.</small>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <a class="brand" href="#">
+            <i>N</i> NEXORA<span>.</span>
+        </a>
+
+        <h2>Find your next favourite.</h2>
+
+        <small>
+            © 2026 NEXORA STUDIO · DEMO STORE
+        </small>
+
+    </footer>
+
+    <!-- Cart overlay -->
+    <div class="shade" id="shade"></div>
+
+    <!-- Shopping cart -->
+    <aside class="drawer" id="drawer">
+
+        <div class="drawer-head">
+
+            <div>
+                <small class="eyebrow">YOUR SELECTION</small>
+
+                <h2>
+                    Your bag
+                    <small id="drawerCount">(0)</small>
+                </h2>
+            </div>
+
+            <button id="closeCart">×</button>
+
+        </div>
+
+        <div class="ship">
+
+            <span id="shipText"></span>
+
+            <div>
+                <i id="shipBar"></i>
+            </div>
+
+        </div>
+
+        <div id="cartItems"></div>
+
+        <div class="summary" id="summary">
+
+            <p>
+                Subtotal
+                <b id="subtotal">₹0</b>
+            </p>
+
+            <p>
+                Shipping
+                <b id="shipping">—</b>
+            </p>
+
+            <h3>
+                Total
+                <b id="total">₹0</b>
+            </h3>
+
+            <button id="checkout">
+                Continue to checkout ↗
+            </button>
+
+            <small>
+                Demo checkout · No real payment is collected
+            </small>
+
+        </div>
+
+    </aside>
+
+    <!-- Product quick view -->
+    <div class="modal-bg" id="modal">
+
+        <div class="modal">
+
+            <button id="closeModal">×</button>
+
+            <div id="modalBody"></div>
+
+        </div>
+
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
